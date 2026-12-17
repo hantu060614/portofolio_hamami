@@ -33,17 +33,23 @@
     <!-- Navigation -->
     <nav class="navbar" role="navigation" aria-label="Main Navigation">
         <a href="#" class="logo" data-magnetic aria-label="Hamami Hamzah Portfolio">🏆</a>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
-            aria-controls="primary-nav">
-            <span></span><span></span>
-        </button>
-        <ul class="nav-links" id="primary-nav">
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
+        <div class="nav-actions">
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+                <button type="button" class="lang-btn" data-lang-btn="id" aria-pressed="false">ID</button>
+                <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="primary-nav">
+                <span></span><span></span>
+            </button>
+        </div>
     </nav>
 
     <main id="smooth-wrapper">
@@ -78,21 +84,23 @@
                 </div>
 
                 <div class="hero-content">
-                    <p class="greeting reveal-text">Halo, Saya</p>
+                    <p class="greeting reveal-text" data-i18n="hero.greeting">Halo, Saya</p>
                     <h1 class="name reveal-text">Hamami Hamzah</h1>
-                    <h2 class="role reveal-text">IT EXPLORER <span>& DEVELOPER</span></h2>
-                    <p class="bio reveal-text">Seorang Yang Antusias di Dunia Teknologi. Menjelajahi dunia fisik dan
-                        arsitektur digital,
-                        menenun konektivitas, dan membentengi sistem. Sebuah perjalanan tanpa henti untuk memahami,
-                        membangun, dan melindungi.</p>
+                    <h2 class="role reveal-text"><span data-i18n="hero.roleMain">IT EXPLORER</span> <span
+                            data-i18n="hero.roleSub">&amp; DEVELOPER</span></h2>
+                    <p class="bio reveal-text" data-i18n="hero.bio">Seorang penggiat dunia teknologi yang berfokus pada
+                        pengembangan pengalaman digital modern, arsitektur sistem yang rapi, serta keamanan siber untuk
+                        membangun dan melindungi solusi digital.</p>
                     <div class="hero-cta reveal-text">
-                        <a href="#projects" class="btn btn-primary" data-magnetic>Explore Me Project</a>
-                        <a href="#contact" class="btn btn-outline" data-magnetic>Contact Me</a>
+                        <a href="#projects" class="btn btn-primary" data-magnetic data-i18n="hero.ctaProjects">Explore My
+                            Project</a>
+                        <a href="#contact" class="btn btn-outline" data-magnetic data-i18n="hero.ctaContact">Contact
+                            Me</a>
                     </div>
                 </div>
                 <div class="scroll-indicator">
                     <span class="ps-symbols">△ ○ ✕ □</span>
-                    <span class="scroll-text">Scroll Down</span>
+                    <span class="scroll-text" data-i18n="hero.scroll">Scroll Down</span>
                 </div>
             </section>
 
@@ -105,48 +113,45 @@
                     <canvas id="lanyard-canvas"></canvas>
                     <div class="lanyard-fallback sr-only">
                         <h3>Hamami Hamzah</h3>
-                        <p>Software Engginer & IT Explorer</p>
-                        <p>ID: DEV-2024-001</p>
+                        <p>Software Engineer &amp; IT Explorer</p>
+                        <p>ID: DEV-2026-001</p>
                     </div>
                 </div>
 
                 <div class="container">
-                    <div class="section-title-wrapper"
-                        style="text-align: left; margin-bottom: 20px; position: relative; z-index: 10;">
-                        <h2 class="section-title" style="margin-bottom: 5px;">ABOUT <span id="aboutMe"
-                                style="position: relative; display: inline-block;">ME
-                                <div id="about-underline"
-                                    style="position: absolute; bottom: -8px; left: 0; width: 100%; height: 4px; background: #0070D1; border-radius: 2px;">
-                                </div>
-                            </span></h2>
+                    <div class="section-title-wrapper about-title-wrapper">
+                        <h2 class="section-title about-section-title"><span data-i18n="about.prefix">ABOUT</span> <span
+                                id="aboutMe" class="about-me-anchor"><span
+                                    data-i18n="about.accent">ME</span><span id="about-underline"
+                                    class="about-underline"></span></span></h2>
                     </div>
                     <div class="about-grid">
                         <div class="about-empty-col"></div>
 
                         <div class="about-text">
-                            <p>Saya adalah seorang penggiat IT yang memiliki semangat untuk membangun pengalaman digital
-                                yang mulus. Perjalanan saya mencakup
-                                eksplorasi di tengah teknologi yang terus berkembang, mulai dari merancang frontend yang
-                                responsif hingga mendalami seluk-beluk keamanan siber.</p>
+                            <p data-i18n="about.bio">Saya adalah seorang penggiat IT yang memiliki semangat untuk
+                                membangun pengalaman digital yang mulus. Perjalanan saya mencakup eksplorasi teknologi
+                                yang terus berkembang, mulai dari merancang antarmuka frontend yang responsif hingga
+                                memahami cara mengamankannya.</p>
 
                             <div class="stats">
                                 <div class="stat-item">
                                     <h3 class="counter" data-target="6">0</h3>
-                                    <p>Years Experience</p>
+                                    <p data-i18n="about.statYears">Years Experience</p>
                                 </div>
                                 <div class="stat-item">
                                     <h3 class="counter" data-target="5">0</h3>
-                                    <p>Projects</p>
+                                    <p data-i18n="about.statProjects">Projects</p>
                                 </div>
                                 <div class="stat-item">
                                     <h3 class="counter" data-target="5">0</h3>
-                                    <p>Awards</p>
+                                    <p data-i18n="about.statAwards">Awards</p>
                                 </div>
                             </div>
 
                             <div class="about-cta" style="margin-top: 40px;">
-                                <a href="assets/CV.pdf" class="btn btn-primary" data-magnetic target="_blank">Download
-                                    CV</a>
+                                <a href="assets/CV.pdf" class="btn btn-primary" data-magnetic target="_blank"
+                                    data-i18n="about.downloadCv">Download CV</a>
                             </div>
                         </div>
                     </div>
@@ -159,11 +164,11 @@
             <section id="skills" class="section skills">
                 <div class="container">
                     <div class="section-title-wrapper skills-header-wrapper">
-                        <div class="ps-symbols-badge"><span class="ps-glyph">△</span> SYSTEM INVENTORY <span
-                                class="ps-glyph">○</span></div>
-                        <h2 class="section-title">My Skills</h2>
-                        <p class="section-desc">Koleksi teknologi, framework, dan tools yang saya gunakan untuk
-                            merancang dan membangun ekosistem digital yang tangguh.</p>
+                        <div class="ps-symbols-badge"><span class="ps-glyph">△</span> <span
+                                data-i18n="skills.badge">SYSTEM INVENTORY</span> <span class="ps-glyph">○</span></div>
+                        <h2 class="section-title" data-i18n="skills.title">My Skills</h2>
+                        <p class="section-desc" data-i18n="skills.desc">Koleksi teknologi, framework, dan tools yang saya
+                            gunakan untuk merancang dan membangun ekosistem digital yang tangguh.</p>
                     </div>
 
                     <div class="skills-grid">
@@ -178,8 +183,8 @@
                                     </svg>
                                 </div>
                                 <div class="category-meta">
-                                    <h3>Frontend</h3>
-                                    <span class="category-count">6 Technologies</span>
+                                    <h3 data-i18n="skills.catFrontend">Frontend</h3>
+                                    <span class="category-count" data-i18n="skills.count6">6 Technologies</span>
                                 </div>
                                 <div class="category-ps-glyph" aria-hidden="true">△</div>
                             </div>
@@ -264,8 +269,8 @@
                                     </svg>
                                 </div>
                                 <div class="category-meta">
-                                    <h3>Backend</h3>
-                                    <span class="category-count">4 Technologies</span>
+                                    <h3 data-i18n="skills.catBackend">Backend</h3>
+                                    <span class="category-count" data-i18n="skills.count4">4 Technologies</span>
                                 </div>
                                 <div class="category-ps-glyph" aria-hidden="true">○</div>
                             </div>
@@ -329,8 +334,8 @@
                                     </svg>
                                 </div>
                                 <div class="category-meta">
-                                    <h3>Other Tools</h3>
-                                    <span class="category-count">4 Technologies</span>
+                                    <h3 data-i18n="skills.catTools">Other Tools</h3>
+                                    <span class="category-count" data-i18n="skills.count4">4 Technologies</span>
                                 </div>
                                 <div class="category-ps-glyph" aria-hidden="true">✕</div>
                             </div>
@@ -390,7 +395,7 @@
             <!-- Projects Section -->
             <section id="projects" class="section projects section-alt">
                 <div class="container">
-                    <h2 class="section-title">All My Project</h2>
+                    <h2 class="section-title" data-i18n="projects.title">All My Project</h2>
                     <div class="projects-grid">
                         <!-- Project 1 -->
                         <div class="project-card tilt-card game-tile">
@@ -398,13 +403,15 @@
                                 <img src="assets/img/image.png" alt="Website Desa Astapada" loading="lazy">
                             </div>
                             <div class="project-info">
-                                <h3>Web Desa Astapada</h3>
-                                <p>Sistem informasi desa berbasis React dan Supabase dengan fitur peta interaktif, layanan pengaduan warga, dan manajemen konten.</p>
+                                <h3 data-i18n="projects.p1Title">Web Desa Astapada</h3>
+                                <p data-i18n="projects.p1Desc">Sistem informasi desa berbasis React dan Supabase dengan
+                                    fitur peta interaktif, layanan pengaduan warga, dan manajemen konten.</p>
                                 <div class="tech-stack">
                                     <span>React</span><span>Tailwind</span><span>Supabase</span><span>Leaflet</span>
                                 </div>
                                 <div class="project-links">
-                                    <a href="https://astapada.id/" class="link">Lihat Detail</a>
+                                    <a href="https://astapada.id/" class="link" target="_blank"
+                                        rel="noopener noreferrer" data-i18n="projects.viewDetail">Lihat Detail</a>
                                 </div>
                             </div>
                             <div class="card-glow"></div>
@@ -412,16 +419,19 @@
                         <!-- Project 2 -->
                         <div class="project-card tilt-card game-tile">
                             <div class="project-image">
-                                <img src="assets/img/msg.png" alt="Website Desa Astapada" loading="lazy">
+                                <img src="assets/img/msg.png" alt="Website Company Profile PT. MarisuksesGemilang"
+                                    loading="lazy">
                             </div>
                             <div class="project-info">
-                                <h3>Web Company Profile PT. MarisuksesGemilang</h3>
-                                <p>Website company profile PT. MarisuksesGemilang dengan fitur katalog produk, profil perusahaan, dan informasi kontak.</p>
+                                <h3 data-i18n="projects.p2Title">Web Company Profile PT. MarisuksesGemilang</h3>
+                                <p data-i18n="projects.p2Desc">Website company profile PT. MarisuksesGemilang dengan
+                                    fitur katalog produk, profil perusahaan, dan informasi kontak.</p>
                                 <div class="tech-stack">
                                     <span>Html</span><span>Tailwind</span><span>Css</span><span>JavaScript</span>
                                 </div>
                                 <div class="project-links">
-                                    <a href="https://marisuksesgemilang.co.id/" class="link">Lihat Detail</a>
+                                    <a href="https://marisuksesgemilang.co.id/" class="link" target="_blank"
+                                        rel="noopener noreferrer" data-i18n="projects.viewDetail">Lihat Detail</a>
                                 </div>
                             </div>
                             <div class="card-glow"></div>
@@ -432,13 +442,18 @@
                                 <img src="assets/img/porto.png" alt="Website Portofolio" loading="lazy">
                             </div>
                             <div class="project-info">
-                                <h3>Web Portofolio</h3>
-                                <p>Website portofolio saya dengan fitur katalog produk, profil perusahaan, dan informasi kontak.</p>
+                                <h3 data-i18n="projects.p3Title">Web Portofolio</h3>
+                                <p data-i18n="projects.p3Desc">Website portofolio pribadi bertema futuristik dengan elemen
+                                    3D interaktif, showcase project, pengalaman, dan kontak.</p>
                                 <div class="tech-stack">
                                     <span>Html</span><span>Tailwind</span><span>Css</span><span>JavaScript</span>
                                 </div>
                                 <div class="project-links">
-                                    <a href="#" class="link">Lihat Detail</a>
+                                    <a href="https://hantu060614.github.io/portofolio_hamami/" class="link"
+                                        target="_blank" rel="noopener noreferrer" data-i18n="projects.viewDetail">Lihat
+                                        Detail</a>
+                                    <a href="https://github.com/hantu060614/portofolio_hamami" class="link"
+                                        target="_blank" rel="noopener noreferrer">GitHub</a>
                                 </div>
                             </div>
                             <div class="card-glow"></div>
@@ -452,33 +467,26 @@
             <!-- Experience Section -->
             <section id="experience" class="section experience">
                 <div class="container">
-                    <h2 class="section-title">Experience</h2>
+                    <h2 class="section-title" data-i18n="exp.title">Experience</h2>
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="timeline-dot"></div>
                             <div class="timeline-content tilt-card game-tile">
-                                <h3>Junior Frontend Developer</h3>
+                                <h3 data-i18n="exp.e1Role">Junior Frontend Developer</h3>
                                 <h4>PT. MarisuksesGemilang</h4>
-                                <span class="date">2022 - 2024</span>
-                                <p>Bertanggung jawab dalam pengembangan dan pemeliharaan website perusahaan, serta membantu dalam pengembangan fitur-fitur baru.</p>
+                                <span class="date">2024 - 2025</span>
+                                <p data-i18n="exp.e1Desc">Bertanggung jawab dalam pengembangan dan pemeliharaan website
+                                    perusahaan, serta membantu dalam pengembangan di bagian frontend saat magang.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot"></div>
                             <div class="timeline-content tilt-card game-tile">
-                                <h3>Freelance UI/UX Designer</h3>
-                                <h4>Freelance</h4>
-                                <span class="date">2025 - 2026</span>
-                                <p>Membantu klien dalam merancang antarmuka pengguna yang intuitif dan user-friendly untuk aplikasi web dan mobile.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content tilt-card game-tile">
-                                <h3>Junior Web Developer</h3>
+                                <h3 data-i18n="exp.e2Role">Junior Web Developer</h3>
                                 <h4>Desa Astapada</h4>
-                                <span class="date">2026 - 2027</span>
-                                <p>Membantu membuatkan website untuk desa agar lebih modern dan mudah diakses oleh masyarakat</p>
+                                <span class="date">2025 - 2026</span>
+                                <p data-i18n="exp.e2Desc">Membantu membuatkan website untuk Layanan desa agar lebih
+                                    modern dan mudah diakses oleh masyarakat</p>
                             </div>
                         </div>
                     </div>
@@ -490,33 +498,99 @@
             <!-- Contact Section -->
             <section id="contact" class="section contact section-alt">
                 <div class="container">
-                    <h2 class="section-title">Let's Connect</h2>
+                    <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
                     <div class="contact-wrapper">
                         <div class="contact-info">
-                            <h3>Punya ide menarik?</h3>
-                            <p>Saya selalu terbuka untuk mendiskusikan pekerjaan desain produk atau peluang kemitraan.
-                            </p>
-                            <a href="mailto:hamamihamzah949@gmail.com" class="email-link">hamamihamzah949@gmail.com</a>
-                            <div class="social-links">
-                                <a href="https://github.com/hantu060614" data-magnetic>GitHub</a>
+                            <div class="availability-pill">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <span data-i18n="contact.available">Available for IT Projects &amp; Collaboration</span>
+                            </div>
+                            <h3 data-i18n="contact.heading">Mari bangun sesuatu bersama.</h3>
+                            <p data-i18n="contact.desc">Tertarik berkolaborasi untuk pengembangan website, aplikasi,
+                                atau kebutuhan sistem IT lainnya? Hubungi saya langsung melalui kanal di bawah atau
+                                kirim pesan lewat formulir.</p>
+
+                            <div class="contact-channels">
+                                <a id="whatsapp-channel-link"
+                                    href="https://wa.me/6285194263285?text=Halo%20Hamami%2C%20saya%20tertarik%20untuk%20berdiskusi%20tentang%20kerja%20sama%20project%20IT."
+                                    class="contact-channel-card game-tile" target="_blank" rel="noopener noreferrer">
+                                    <div class="channel-icon-box" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div class="channel-meta">
+                                        <span class="channel-name">WhatsApp</span>
+                                        <span class="channel-desc" data-i18n="contact.waDesc">Chat langsung untuk kerja
+                                            sama &amp; diskusi cepat</span>
+                                    </div>
+                                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                                </a>
+
+                                <a href="https://github.com/hantu060614" class="contact-channel-card game-tile"
+                                    target="_blank" rel="noopener noreferrer">
+                                    <div class="channel-icon-box" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                    </div>
+                                    <div class="channel-meta">
+                                        <span class="channel-name">GitHub</span>
+                                        <span class="channel-desc" data-i18n="contact.ghDesc">@hantu060614 • Lihat project
+                                            &amp; source code</span>
+                                    </div>
+                                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                                </a>
+
                                 <a href="https://www.instagram.com/hamyhmz_403?utm_source=ig_web_button_share_sheet&obrf=ZDNlZDc0MzIxNw=="
-                                    data-magnetic>Instagram</a>
+                                    class="contact-channel-card game-tile" target="_blank" rel="noopener noreferrer">
+                                    <div class="channel-icon-box" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="channel-meta">
+                                        <span class="channel-name">Instagram</span>
+                                        <span class="channel-desc" data-i18n="contact.igDesc">@hamyhmz_403 • Terhubung
+                                            &amp; kirim DM</span>
+                                    </div>
+                                    <span class="channel-arrow" aria-hidden="true">↗</span>
+                                </a>
                             </div>
                         </div>
+
                         <form class="contact-form tilt-card game-tile" id="contact-form">
+                            <div class="form-header">
+                                <span class="form-eyebrow" data-i18n="form.eyebrow">△ DIRECT MESSAGE ○</span>
+                                <h3 data-i18n="form.title">Kirim Pesan ke Email</h3>
+                            </div>
+                            <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="sr-only"
+                                aria-hidden="true">
                             <div class="input-group">
-                                <input type="text" id="name" required placeholder=" " autocomplete="name">
-                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required placeholder=" " autocomplete="name">
+                                <label for="name" data-i18n="form.name">Name</label>
                             </div>
                             <div class="input-group">
-                                <input type="email" id="email" required placeholder=" " autocomplete="email">
-                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder=" "
+                                    autocomplete="email">
+                                <label for="email" data-i18n="form.email">Email</label>
                             </div>
                             <div class="input-group">
-                                <textarea id="message" rows="5" required placeholder=" "></textarea>
-                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message" data-i18n="form.message">Message</label>
                             </div>
-                            <button type="submit" class="btn btn-primary" data-magnetic>Kirim Pesan</button>
+                            <button type="submit" class="btn btn-primary" data-magnetic
+                                data-i18n="form.submit">Kirim Pesan</button>
+                            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                         </form>
                     </div>
                 </div>
@@ -525,8 +599,9 @@
             <!-- Footer -->
             <footer>
                 <div class="container">
-                    <p>&copy; 2026 Hamami Hamzah. All rights reserved. <span>△ ○ ✕ □</span></p>
-                    <button id="back-to-top" data-magnetic>↑ Top</button>
+                    <p><span data-i18n="footer.rights">&copy; 2026 Hamami Hamzah. All rights reserved.</span> <span
+                            class="footer-glyphs">△ ○ ✕ □</span></p>
+                    <button id="back-to-top" data-magnetic data-i18n="footer.top">↑ Top</button>
                 </div>
             </footer>
         </div>
@@ -542,6 +617,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
     <!-- Custom Scripts -->
+    <script src="js/i18n.js"></script>
     <script src="js/three-scene.js"></script>
     <script src="js/lanyard.js"></script>
     <script src="js/main.js"></script>
